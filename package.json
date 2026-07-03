@@ -1,0 +1,30 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "description": "End-to-end test automation framework built with Playwright and TypeScript \u2014 Page Object Model, API testing, and CI/CD integration.",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:smoke": "playwright test --grep @smoke",
+    "report": "playwright show-report",
+    "ai:demo": "ts-node ai/orchestrator.ts"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "test-automation",
+    "qa",
+    "sdet",
+    "e2e",
+    "api-testing"
+  ],
+  "author": "Arunkumar Jayakumar",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0"
+  }
+}
