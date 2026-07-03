@@ -1,5 +1,7 @@
 # Playwright Automation Framework
 
+![Playwright Tests](https://github.com/jarunkumar2222/playwright-automation-framework/actions/workflows/main.yml/badge.svg)
+
 An end-to-end test automation framework built with **Playwright** and **TypeScript**, demonstrating a clean, scalable approach to UI and API test automation with CI/CD integration.
 
 It follows the same engineering practices I use day to day: the **Page Object Model**, fixture-based dependency injection, centralised test data, cross-browser execution, and pipelines that run on every commit.
